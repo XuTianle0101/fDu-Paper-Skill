@@ -1,3 +1,5 @@
+
+
 # Fudan Graduate Thesis Skill
 
 English | [简体中文](README.zh-CN.md)
@@ -121,7 +123,7 @@ Restart Codex after reinstalling so the updated skill is loaded.
 If the repository was installed from GitHub and you already have a local checkout:
 
 ```bash
-cd path/to/fdu-final-paper-skill
+cd path/to/fDu-Paper-Skill
 git pull
 rm -rf "${CODEX_HOME:-$HOME/.codex}/skills/fdu-final-paper-skill"
 cp -R skills/fdu-final-paper-skill "${CODEX_HOME:-$HOME/.codex}/skills/"
